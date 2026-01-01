@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/actv_example"
+        android:title="ACTV EXAMPLE" />
+    <item
+        android:id="@+id/alert_example"
+        android:title="ACTV EXAMPLE" />
+    <item
+        android:id="@+id/analog_digital"
+        android:title="ANALOG DIGITAL EXAMPLE" />
+    <item
+        android:id="@+id/arith_example"
+        android:title="ARITHM EXAMPLE" />
+    <item
+        android:id="@+id/checkbox_example"
+        android:title="CHECK BOX EXAMPLE" />
+    <item
+        android:id="@+id/custom_toast"
+        android:title="CUSTOM TOAST EXAMPLE" />
+    <item
+        android:id="@+id/dpicker"
+        android:title="DATE PICKER EXAMPLE" />
+    <item
+        android:id="@+id/first_activity"
+        android:title="FIRST ACTIVITY EXAMPLE" />
+    <item
+        android:id="@+id/for_example"
+        android:title="FOR EXAMPLE" />
+    <item
+        android:id="@+id/if_example"
+        android:title="IF EXAMPLE" />
+    <item
+        android:id="@+id/mainactivity"
+        android:title="MAIN ACTIVITY" />
+    <item
+        android:id="@+id/implicit_intent_example"
+        android:title="IMPLICIT INTENT EXAMPLE" />
+    <item
+        android:id="@+id/one_activity"
+        android:title="ONE ACTIVITY" />
+    <item
+        android:id="@+id/pbar_example"
+        android:title="PROGRESSBAR EXAMPLE" />
+    <item
+        android:id="@+id/rbar_example"
+        android:title="RATINBAR EXAMPLE" />
+    <item
+        android:id="@+id/screen_orientation_example"
+        android:title="SCREEN ORIENTATION" />
+    <item
+        android:id="@+id/seekbar_example"
+        android:title="SEEKBAR" />
+    <item
+        android:id="@+id/spinner"
+        android:title="SPINNER EXAMPLE" />
+    <item
+        android:id="@+id/switch_example"
+        android:title="SWITCH EXAMPLE" />
+    <item
+        android:id="@+id/tpicker"
+        android:title="TIMEPICKER EXAMPLE" />
+    <item
+        android:id="@+id/toggle_button"
+        android:title="TOGGLE BUTTON EXAMPLE" />
+    <item
+        android:id="@+id/while_example"
+        android:title="WHILE EXAMPLE" />
+
+</menu>
